@@ -219,6 +219,20 @@ tbody tr:hover { background: #fcfdfc; }
 .portal-package small { color: #89938d; display: block; font-size: 8px; margin-top: 4px; }
 .portal-package b { color: var(--green); font-size: 10px; }
 .portal-package-list { display: grid; gap: 8px; }
+.portal-package:disabled { cursor: not-allowed; opacity: .7; }
+.portal-package.selected { background: #f0f7f1; border-color: #83b392; box-shadow: 0 0 0 2px rgba(21,122,86,.08); }
+.portal-package:focus-visible { outline: 3px solid #a7d6b8; outline-offset: 2px; }
+.checkout-panel { background: #fff; border: 1px solid #e6ece6; border-radius: 9px; margin-top: 14px; padding: 13px; }
+.checkout-panel[hidden] { display: none; }
+.checkout-summary { align-items: center; display: flex; font-size: 9px; gap: 10px; justify-content: space-between; }
+.checkout-summary strong { line-height: 1.5; }
+.checkout-summary span { color: var(--green); font-size: 11px; font-weight: 700; white-space: nowrap; }
+.checkout-actions { display: flex; justify-content: flex-end; margin-top: 11px; }
+.payment-status { background: #f2f7f1; border-radius: 7px; color: #526b55; display: grid; font-size: 9px; gap: 5px; line-height: 1.5; margin-top: 11px; padding: 10px; }
+.payment-status[hidden] { display: none; }
+.payment-status-message { font-size: 10px; }
+.payment-countdown { color: var(--green); font-family: Manrope, sans-serif; font-size: 23px; font-weight: 800; letter-spacing: -.5px; }
+.demo-warning { background: #f5f6f3; border-radius: 6px; color: #77827b; font-size: 9px; line-height: 1.55; margin: 0; padding: 9px; }
 .portal-list-heading { font-family: Manrope, sans-serif; font-size: 12px; margin: 0 0 10px; }
 .portal-demo-tag { background: #fff4e2; border-radius: 20px; color: #9b6c23; font-size: 8px; font-weight: 700; letter-spacing: .4px; margin-left: auto; padding: 6px 9px; }
 .portal-package { margin: 0; text-align: left; width: 100%; }

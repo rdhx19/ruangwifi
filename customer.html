@@ -33,7 +33,12 @@
 
         <h2 class="portal-list-heading">Pilih paket internet</h2>
         <div class="portal-package-list" id="package-list" aria-live="polite"></div>
-        <p class="portal-footnote">Pembayaran QRIS Midtrans belum terhubung. Halaman ini hanya pratinjau dan tidak memproses pembayaran.</p>
+        <section class="checkout-panel" id="checkout-panel" hidden aria-label="Ringkasan pembayaran">
+          <div class="checkout-summary"><strong id="selected-package-name"></strong><span id="selected-package-price"></span></div>
+          <div class="payment-status" id="payment-status" hidden></div>
+          <div class="checkout-actions" id="checkout-actions"></div>
+        </section>
+        <p class="portal-footnote">Pembayaran QRIS Midtrans dan akses MikroTik belum terhubung. Tombol “Sudah bayar” hanya untuk simulasi demo.</p>
       </section>
     </main>
 
