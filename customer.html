@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7f5" />
+    <meta
+      name="description"
+      content="Pilih paket internet Ruang WiFi tanpa perlu membuat akun."
+    />
+    <title>Pilih Paket — Ruang WiFi</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./customer.js" defer></script>
+  </head>
+  <body>
+    <main class="portal-overlay">
+      <section class="portal-card" aria-labelledby="portal-heading">
+        <header class="portal-head">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M5.5 12.5a15.4 15.4 0 0 1 21 0M9.6 16.8a9.3 9.3 0 0 1 12.8 0m-8.7 4.3a3.1 3.1 0 0 1 4.6 0" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+              <circle cx="16" cy="25.2" r="1.7" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="brand-copy"><strong>ruang<span>wifi</span></strong><small>INTERNET HOTSPOT</small></span>
+          <span class="portal-demo-tag">PRATINJAU</span>
+        </header>
+
+        <p class="eyebrow">SELAMAT DATANG</p>
+        <h1 class="portal-heading" id="portal-heading">Internet nyaman, mulai di sini.</h1>
+        <p class="portal-description">Pilih paket internet dan lanjutkan pembayaran. Tidak perlu login atau membuat akun.</p>
+        <div class="portal-router"><span aria-hidden="true"></span>Jaringan Hotspot · 10.10.10.1</div>
+
+        <h2 class="portal-list-heading">Pilih paket internet</h2>
+        <div class="portal-package-list" id="package-list" aria-live="polite"></div>
+        <p class="portal-footnote">Pembayaran QRIS Midtrans belum terhubung. Halaman ini hanya pratinjau dan tidak memproses pembayaran.</p>
+      </section>
+    </main>
+
+    <div class="modal-backdrop" id="modal-backdrop" hidden>
+      <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div id="modal-content"></div>
+      </section>
+    </div>
+  </body>
+</html>
